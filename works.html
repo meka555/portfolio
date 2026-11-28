@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Works - Meka's Portfolio</title>
+    <!-- 同じCSSファイルを読み込みます -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ヘッダー（index.htmlと全く同じものにします） -->
+    <header>
+        <h1>Meka's Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">About</a></li>
+                <li><a href="works.html">Works</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+    <section id="works">
+        <h2>Works</h2>
+
+        <!-- 絞り込み用のプルダウン -->
+        <div class="filter-controls">
+            <label>
+                年代：
+                <select id="filter-year">
+                    <option value="all">すべて</option>
+                    <option value="2026">2026年</option>
+                    <option value="2025">2025年</option>
+                </select>
+            </label>
+
+            <label>
+                ジャンル：
+                <select id="filter-category">
+                    <option value="all">すべて</option>
+                    <option value="music">楽曲</option>
+                    <option value="movie">映像</option>
+                    <option value="programming">PG</option>
+                    <option value="illust">イラスト</option>
+                </select>
+            </label>
+        </div>
+
+        <div class="work-list">
+
+
+    <div class="work-item" data-year="2026" data-category="programming">
+        <img src="portofolio.png" alt="ポートフォリオサイト" class="work-thumb">
+
+        <!-- 右側：テキストとボタンをひとまとめにする -->
+        <div class="work-info">
+            <span class="work-meta">2026 / PG</span>
+            <h3>ポートフォリオサイト</h3>
+            <p>HTML/CSS/JavaScriptでこのポートフォリオサイトを作成しました。</p>
+        </div>
+    </div>
+
+    <div class="work-item" data-year="2026" data-category="movie">
+        <img src="maxresdefault.jpg" alt="MV制作企画2026前期" class="work-thumb">
+
+        <!-- 右側：テキストとボタンをひとまとめにする -->
+        <div class="work-info">
+            <span class="work-meta">2026 / 映像</span>
+            <h3>MV制作企画2026前期「サメ冷めデビルft.初音ミク」</h3>
+            <p>映像制作を担当しました。</p>
+            <a href="https://youtu.be/3S2jWK5afYY?si=AUuDGrnmLVi5cbQy&t=1673" target="_blank" rel="noopener noreferrer" class="youtube-btn">
+                ▶ YouTubeで見る
+        </a>
+        </div>
+    </div>
+
+    <div class="work-item" data-year="2026" data-category="music">
+        <img src="maxresdefault.jpg" alt="MV制作企画2026前期" class="work-thumb">
+
+        <!-- 右側：テキストとボタンをひとまとめにする -->
+        <div class="work-info">
+            <span class="work-meta">2026 / 楽曲</span>
+            <h3>MV制作企画2026前期「Nubicantor」</h3>
+            <p>楽曲制作を担当しました。</p>
+            <a href="https://youtu.be/3S2jWK5afYY?si=FVK9ZnN_-RljdtSr&t=1123" target="_blank" rel="noopener noreferrer" class="youtube-btn">
+                ▶ YouTubeで見る
+        </a>
+        </div>
+    </div>
+
+    <div class="work-item" data-year="2026" data-category="music">
+        <img src="maxresdefault.jpg" alt="MV制作企画2026前期" class="work-thumb">
+
+        <!-- 右側：テキストとボタンをひとまとめにする -->
+        <div class="work-info">
+            <span class="work-meta">2026 / 楽曲</span>
+            <h3>MV制作企画2026前期「vIper fang」</h3>
+            <p>楽曲制作を担当しました。</p>
+            <a href="https://youtu.be/3S2jWK5afYY?si=l96qgD41vxkMEjM_&t=1986" target="_blank" rel="noopener noreferrer" class="youtube-btn">
+                ▶ YouTubeで見る
+        </a>
+        </div>
+    </div>  
+
+    <div class="work-item" data-year="2026" data-category="music">
+        <img src="hallucination.png" alt="アルバム制作企画2026前期" class="work-thumb">
+
+        <!-- 右側：テキストとボタンをひとまとめにする -->
+        <div class="work-info">
+            <span class="work-meta">2026 / 楽曲</span>
+            <h3>アルバム制作企画2026前期「Hallucination」</h3>
+            <p>7. After Humanityを寄稿しました。</p>
+            <a href="https://x.com/digicre_sound/status/2109948576155754529?a=Urbkg2Dbddf71b_BIVw&s=20" target="_blank" rel="noopener noreferrer" class="twitter-btn">
+                ▶ Twitterで見る(XFD動画)
+        </a>
+        </div>
+    </div> 
+
+    <div class="work-item" data-year="2026" data-category="music">
+        <img src="2025MVafter.jpg" alt="MV制作企画2025後期" class="work-thumb">
+
+        <!-- 右側：テキストとボタンをひとまとめにする -->
+        <div class="work-info">
+            <span class="work-meta">2026 / 楽曲</span>
+            <h3>MV制作企画2025後期「愛憎Myマイン」</h3>
+            <p>楽曲制作を担当しました。</p>
+            <div class="work-links">
+                <a href="https://youtu.be/h7L6glMcNWg?si=etNE4-rax5ITz42g&t=5" target="_blank" rel="noopener noreferrer" class="link-btn youtube-btn">
+                ▶ YouTubeで見る
+                </a> 
+                <a href="https://x.com/sitdigicre/status/2066370114673332471?a=ykmPuDEBeSmcFGa8g-U&s=20" target="_blank" rel="noopener noreferrer" class="link-btn twitter-btn">
+                ▶ Twitterで見る
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="work-item" data-year="2026" data-category="music">
+        <img src="2025MVafter.jpg" alt="MV制作企画2025後期" class="work-thumb">
+
+        <!-- 右側：テキストとボタンをひとまとめにする -->
+        <div class="work-info">
+            <span class="work-meta">2026 / 楽曲</span>
+            <h3>MV制作企画2025後期「ブーケ」</h3>
+            <p>楽曲制作を担当しました。</p>
+            <div class="work-links">
+                <a href="https://youtu.be/h7L6glMcNWg?si=X24wjN7lSQf9elB3&t=115" target="_blank" rel="noopener noreferrer" class="link-btn youtube-btn">
+                ▶ YouTubeで見る
+                </a> 
+                <a href="https://x.com/sitdigicre/status/2066377660767543783?a=Rm_RQYONuDqTpPGnX50&s=20" target="_blank" rel="noopener noreferrer" class="link-btn twitter-btn">
+                ▶ Twitterで見る
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="work-item" data-year="2026" data-category="music">
+        <img src="2025MVafter.jpg" alt="MV制作企画2025後期" class="work-thumb">
+
+        <!-- 右側：テキストとボタンをひとまとめにする -->
+        <div class="work-info">
+            <span class="work-meta">2026 / 楽曲</span>
+            <h3>MV制作企画2025後期「明暗」</h3>
+            <p>楽曲制作を担当しました。</p>
+            <div class="work-links">
+                <a href="https://youtu.be/h7L6glMcNWg?si=wNmz9QWnODYxLclY&t=1220" target="_blank" rel="noopener noreferrer" class="link-btn youtube-btn">
+                ▶ YouTubeで見る
+                </a> 
+                <a href="https://x.com/sitdigicre/status/2067827211764126049?a=x320Wrsvg8Ozud6uFvY&s=20" target="_blank" rel="noopener noreferrer" class="link-btn twitter-btn">
+                ▶ Twitterで見る
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="work-item" data-year="2026" data-category="movie">
+        <img src="2025MVafter.jpg" alt="MV制作企画2025後期" class="work-thumb">
+
+        <!-- 右側：テキストとボタンをひとまとめにする -->
+        <div class="work-info">
+            <span class="work-meta">2026 / 映像</span>
+            <h3>MV制作企画2025後期「Frθzen」</h3>
+            <p>映像制作を担当しました。</p>
+            <div class="work-links">
+                <a href="https://youtu.be/h7L6glMcNWg?si=Y_hZGWKPIv0d5RLy&t=473" target="_blank" rel="noopener noreferrer" class="link-btn youtube-btn">
+                ▶ YouTubeで見る
+                </a> 
+                <a href="https://x.com/sitdigicre/status/2066740048696054114?a=77qzOJw5-nJWAhXgzMc&s=20" target="_blank" rel="noopener noreferrer" class="link-btn twitter-btn">
+                ▶ Twitterで見る
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="work-item" data-year="2026" data-category="movie music illust">
+        <img src="come_to_digicre.png" alt="デジクリに入りませんか" class="work-thumb">
+
+        <!-- 右側：テキストとボタンをひとまとめにする -->
+        <div class="work-info">
+            <span class="work-meta">2026 / 楽曲, 映像, イラスト</span>
+            <h3>デジクリに入りませんかfeat.知声</h3>
+            <p>新歓用にオリジナルソングを作りました。</p>
+            <div class="work-links"> 
+                <a href="https://x.com/butsurimechamuz/status/2038290474453352545?a=yAuw5bUSTscht9df3zU&s=20" target="_blank" rel="noopener noreferrer" class="link-btn twitter-btn">
+                ▶ Twitterで見る
+                </a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+
+    </section>
+</main>
+
+<footer>
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+</footer>
+
+<script src="filter.js"></script>
+</body>
+
+</html>
